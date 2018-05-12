@@ -1,1 +1,1 @@
----
+Each band is composed of a haptic ERM motor, IR LED, and IR photodiode. This set of devices is mounted to a strip of cloth to be affixed to the user's wrists and ankles, and connect to an arduino via a breadboard and 16 channel motor controller. A baseline IR light level is used to filter out the background information, and select the intensity of the vibration the ERM generates at any given point in time.    
