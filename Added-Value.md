@@ -1,1 +1,1 @@
----
+The overall format, behavior, and scope of behavior were solely contributed by me. The only part of this project produced by anyone else was the adafruit driver used to manage the final details of controlling the motors. 
